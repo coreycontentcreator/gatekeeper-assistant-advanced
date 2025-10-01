@@ -1,0 +1,59 @@
+# Core dependencies for Gatekeeper AI Assistant
+# Python 3.8+ required
+
+# Async support
+asyncio
+
+# Data handling
+dataclasses
+
+# Date and time handling  
+datetime
+
+# Type hints support
+typing
+
+# JSON handling
+json
+
+# File system operations
+os
+pathlib
+
+# Logging
+logging
+
+# Regular expressions
+re
+
+# Collections
+collections
+
+# Enum support
+enum
+
+# Hash functions
+hashlib
+
+# Random number generation
+random
+
+# Additional useful packages (optional but recommended)
+# Uncomment as needed:
+
+# aiohttp>=3.8.0          # For async HTTP requests
+# requests>=2.28.0        # For HTTP requests
+# pydantic>=1.10.0        # For data validation
+# sqlalchemy>=1.4.0       # For database operations
+# openai>=0.27.0          # For OpenAI API integration
+# anthropic>=0.3.0        # For Anthropic Claude API
+# beautifulsoup4>=4.11.0  # For web scraping
+# matplotlib>=3.6.0       # For data visualization
+# pandas>=1.5.0           # For data analysis
+# numpy>=1.23.0           # For numerical operations
+# scikit-learn>=1.1.0     # For machine learning
+# jupyter>=1.0.0          # For notebook development
+# pytest>=7.2.0           # For testing
+# black>=22.10.0          # For code formatting
+# flake8>=5.0.0           # For code linting
+# mypy>=0.991             # For type checking
